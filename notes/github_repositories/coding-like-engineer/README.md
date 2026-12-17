@@ -18,4 +18,6 @@
 | [tirth8205/code-review-graph](code-review-graph.md) | A local code knowledge graph built with Tree-sitter and kept up to date by hooks. Over MCP it gives the agent a small review context: callers, dependents, tests… | 8 | 0 |
 | [blader/napkin](napkin.md) | A per-repo runbook the agent keeps for itself. It records its own mistakes, your corrections and what worked in `.claude/napkin.md`, reads it at the start of ev… | 1 | 0 |
 | [danyuchn/first-principles-skill](first-principles-skill.md) | A first-principles thinking skill (a fork of tt-a1i/first-principles-skill) that adds a Phase 0, "Delete First": before solving a problem, ask whether it should… | 1 | 0 |
+| [stablyai/orca](orca.md) | An open-source agent IDE that runs a fleet of bots on your own Claude Code, Codex or Grok subscriptions, with parallel worktrees, orchestration, diff review and a mobile app. | 12 | 0 |
+| [cursor/plugins](plugins.md) | The Cursor plugin spec and official marketplace plugins: team workflows (CI, review, ship), thermo-nuclear review, Ralph loop, continual learning, pstack principles and third-party integrations. | 126 | 14 |
 | [paperclipai/paperclip](paperclip.md) | An open-source server and React UI that orchestrates a team of AI agents to run a business: org chart, budgets, governance and tasks, with Claude Code, Codex, Cursor… | 77 | 6 |
